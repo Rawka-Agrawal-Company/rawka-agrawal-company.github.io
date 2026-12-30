@@ -21,12 +21,12 @@ description: "End-to-end services in one place, including bookkeeping, resident 
 <li class="journey-step"><span class="num">05</span><h3>Tribunal matters</h3><p>Appellate and tribunal work with continuity from the assessment record.</p></li>
 <li class="journey-step"><span class="num">06</span><h3>Audits</h3><p>Statutory audit, bank branch audit, concurrent audit and internal audit to professional standards.</p></li>
 </ol>
-<div class="section-head" style="margin-top:48px"><p class="kicker">Also under the same roof</p><h2>Company law, secretarial and DSC support</h2><p>Company requirements are handled alongside tax and audit work, without the client having to coordinate elsewhere.</p></div>
-<div class="grid two">
+<div class="roof"><p class="kicker">Also under the same roof</p><h2>Company law, secretarial and DSC support</h2><p class="roof-copy">Company requirements are handled alongside tax and audit work, without the client having to coordinate elsewhere.</p>
+<div class="grid two roof-grid">
 <article class="card"><h3>Company law work</h3><p>Company law related work and compliance support for companies, coordinated with accounting, tax and audit.</p></article>
 <article class="card"><h3>Company secretary related support</h3><p>Company secretary related working and support, provided as part of the one-place service.</p></article>
 <article class="card"><h3>DSC (Digital Signature Certificate)</h3><p>DSC preparation and support for filings and compliance, coordinated with the related company and tax work.</p></article>
-</div></div></section>
+</div></div></div></section>
 
 <section class="cta-band rac-full"><div class="wrap">
 <div><h2>Discuss a matter with the firm</h2><p>Reach our Indore office by phone or email.</p></div>

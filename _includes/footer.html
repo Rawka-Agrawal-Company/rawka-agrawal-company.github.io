@@ -1,12 +1,18 @@
-<div class="page__footer-follow">
-  <ul class="social-icons">
-    <li><strong>Rawka Agrawal &amp; Company</strong></li>
-    <li>401, Chetak Centre, 12/2 RNT Marg, Indore 452001</li>
-    <li><a href="tel:+919826297313">+91 98262 97313</a></li>
-    <li><a href="mailto:sandeepgarg.fca@gmail.com">sandeepgarg.fca@gmail.com</a></li>
-    <li><a href="{{ '/about/' | relative_url }}">About</a></li>
-    <li><a href="{{ '/services/' | relative_url }}">Services</a></li>
-    <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
-  </ul>
+<div class="footer-grid">
+  <div>
+    <h2>One firm for the full journey.</h2>
+    <p>Rawka Agrawal &amp; Company<br>401, Chetak Centre, 12/2 RNT Marg, Indore 452001</p>
+  </div>
+  <nav class="footer-links" aria-label="Footer">
+    <a href="{{ '/about/' | relative_url }}">About</a>
+    <a href="{{ '/services/' | relative_url }}">Services</a>
+    <a href="{{ '/#blog' | relative_url }}">Blog</a>
+    <a href="{{ '/#contact' | relative_url }}">Contact</a>
+  </nav>
 </div>
-<div class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.title }}.</div>
+<div class="footer-bottom">
+  <span>Rawka Agrawal &amp; Company</span>
+  <a href="tel:+919826297313">+91 98262 97313</a>
+  <a href="mailto:sandeepgarg.fca@gmail.com">sandeepgarg.fca@gmail.com</a>
+  <span>&copy; {{ site.time | date: '%Y' }}</span>
+</div>

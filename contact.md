@@ -9,7 +9,7 @@ description: "Contact Rawka Agrawal & Company, Chartered Accountants, 401 Chetak
 <section class="page-hero rac-full"><div class="wrap">
 <p class="eyebrow">Contact</p>
 <h1>Contact the firm</h1>
-<p>Our office is at Chetak Centre, RNT Marg, Indore. Call or write to us for direct tax, audit or accounting matters.</p>
+<p>Our office is at Chetak Centre, RNT Marg, Indore. Call or write to us about bookkeeping, return filing, tax matters, assessment, tribunal work, audits or company compliance.</p>
 </div></section>
 
 <section class="block"><div class="wrap contact-grid">
@@ -34,19 +34,24 @@ description: "Contact Rawka Agrawal & Company, Chartered Accountants, 401 Chetak
   <label for="rac-mobile">Mobile number</label>
   <input id="rac-mobile" type="tel" name="mobile_number" autocomplete="tel" inputmode="tel" placeholder="+91" required>
   <label for="rac-city">City</label>
-  <input id="rac-city" type="text" name="city" autocomplete="address-level2">
+  <input id="rac-city" type="text" name="city" autocomplete="address-level2" required>
   <label for="rac-service">Service required</label>
   <select id="rac-service" name="service" required>
-    <option>Direct tax / assessment</option>
-    <option>Audit</option>
-    <option>ITR / TDS filing</option>
+    <option value="">Select a service</option>
     <option>Bookkeeping</option>
+    <option>Return filing</option>
+    <option>Income tax matters and communication</option>
+    <option>Assessment and scrutiny</option>
+    <option>Tribunal matters</option>
+    <option>Audits</option>
+    <option>Company law work</option>
+    <option>Company secretary related support</option>
+    <option>DSC preparation and support</option>
     <option>Consultancy</option>
-    <option>Other</option>
   </select>
   <label for="rac-message">Message</label>
   <textarea id="rac-message" name="message" required></textarea>
-  <button class="btn gold" type="submit">Send request</button>
+  <button class="btn gold" type="submit">Send enquiry</button>
 </form>
 </div>
 </div></section>

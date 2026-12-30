@@ -12,4 +12,4 @@ main:
   - title: "Blog"
     url: /#blog
   - title: "Contact"
-    url: /contact/
+    url: /#contact
