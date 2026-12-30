@@ -140,3 +140,12 @@ footer{background:#07162b;color:#aebdd0;padding:54px 0 34px}footer .cols{display
   .actions .btn{width:auto;flex:1;padding:13px 10px;text-align:center}
   .hero-meta{margin-top:34px}
 }
+
+/* Homepage section navigation */
+#chartered-accountancy,#our-story,#services,#leadership,#office,#blog{scroll-margin-top:82px}
+.office-details p{margin:0 0 1.1rem}
+.office-details a{overflow-wrap:anywhere}
+@media(max-width:900px){
+  #chartered-accountancy,#our-story,#services,#leadership,#office,#blog{scroll-margin-top:64px}
+  .office-home{gap:1.4rem}
+}

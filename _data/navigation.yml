@@ -1,11 +1,15 @@
 main:
-  - title: "Home"
-    url: /
-  - title: "About"
-    url: /about/
+  - title: "Chartered Accountancy"
+    url: /#chartered-accountancy
+  - title: "Our story"
+    url: /#our-story
   - title: "Services"
-    url: /services/
-  - title: "Insights"
-    url: /#insights
+    url: /#services
+  - title: "Leadership"
+    url: /#leadership
+  - title: "Office"
+    url: /#office
+  - title: "Blog"
+    url: /#blog
   - title: "Contact"
     url: /contact/
