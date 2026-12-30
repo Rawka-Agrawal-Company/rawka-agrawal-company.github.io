@@ -1,9 +1,11 @@
 main:
   - title: "Home"
     url: /
-  - title: "About Us"
+  - title: "About"
     url: /about/
   - title: "Services"
     url: /services/
+  - title: "Insights"
+    url: /#insights
   - title: "Contact"
     url: /contact/

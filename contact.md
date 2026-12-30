@@ -1,44 +1,48 @@
 ---
-title: "Contact Us"
+layout: splash
+author_profile: false
+title: "Contact"
 permalink: /contact/
-layout: single
+description: "Contact Rawka Agrawal & Company, Chartered Accountants, 401 Chetak Centre, 12/2 RNT Marg, Indore 452001. Phone +91 98262 97313."
 ---
 
-**Office Address:** 401, Chetak Centre, 12/2 RNT Marg, Indore 452001, Madhya Pradesh, India  
-**Phone:** +91 98262 97313  
-**Email:** sandeepgarg.fca@gmail.com | kcagrawalco@gmail.com  
+<section class="page-hero rac-full"><div class="wrap">
+<p class="eyebrow">Contact</p>
+<h1>Contact the firm</h1>
+<p>Our office is at Chetak Centre, RNT Marg, Indore. Call or write to us for direct tax, audit or accounting matters.</p>
+</div></section>
 
-Please fill out the form below to request a consultation.
+<section class="block"><div class="wrap contact-grid">
+<div class="contact-card">
+<h3>Office</h3>
+<p><strong>Rawka Agrawal &amp; Company</strong><br>401, Chetak Centre, 12/2 RNT Marg,<br>Indore 452001, Madhya Pradesh, India</p>
+<p><strong>Phone</strong><br><a href="tel:+919826297313">+91 98262 97313</a></p>
+<p><strong>Email</strong><br><a href="mailto:sandeepgarg.fca@gmail.com">sandeepgarg.fca@gmail.com</a></p>
+<p><a class="btn navy" href="https://maps.google.com/?q=Chetak+Centre,+RNT+Marg,+Indore" target="_blank" rel="noopener">Open in Google Maps</a></p>
+</div>
 
+<div class="contact-card">
+<h3>Send a message</h3>
+<p>Share the nature of your matter and we will respond from the office.</p>
 <form action="https://api.web3forms.com/submit" method="POST">
   <input type="hidden" name="access_key" value="27d75b25-3c63-4e55-9e15-c4f9e577c265">
-
-  <label>Name:</label><br>
-  <input type="text" name="name" required style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
-
-  <label>Email:</label><br>
-  <input type="email" name="email" required style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
-
-  <label>Service Required:</label><br>
-  <input type="text" name="service" required style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
-
-  <label>Message:</label><br>
-  <textarea name="message" rows="4" required style="width: 100%; padding: 8px; margin-bottom: 10px;"></textarea><br>
-
-  <button type="submit" style="padding: 10px 20px; background-color: #333; color: white; border: none; cursor: pointer;">Send Request</button>
+  <input type="hidden" name="subject" value="Website enquiry: Rawka Agrawal & Company">
+  <label for="rac-name">Name</label>
+  <input id="rac-name" type="text" name="name" required>
+  <label for="rac-email">Email</label>
+  <input id="rac-email" type="email" name="email" required>
+  <label for="rac-service">Service required</label>
+  <select id="rac-service" name="service" required>
+    <option>Direct tax / assessment</option>
+    <option>Audit</option>
+    <option>ITR / TDS filing</option>
+    <option>Bookkeeping</option>
+    <option>Consultancy</option>
+    <option>Other</option>
+  </select>
+  <label for="rac-message">Message</label>
+  <textarea id="rac-message" name="message" required></textarea>
+  <button class="btn gold" type="submit">Send request</button>
 </form>
-
-<hr style="margin: 30px 0;">
-
-<h3>Find Our Office</h3>
-<div style="width: 100%; height: 350px; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-  <iframe 
-  width="100%" 
-  height="450" 
-  style="border:0; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);" 
-  frameborder="0" 
-  scrolling="no" 
-  marginheight="0" 
-  marginwidth="0" 
-  src="https://maps.google.com/maps?width=100%25&amp;height=450&amp;hl=en&amp;q=Chetak%20Centre,%20RNT%20Marg,%20Indore&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=B&amp;output=embed">
-</iframe>
+</div>
+</div></section>

@@ -1,18 +1,22 @@
 # Site settings
 title: "Rawka Agrawal & Company"
+subtitle: "Chartered accountants in Indore"
 email: "sandeepgarg.fca@gmail.com"
-description: >- 
-  Established in 1979, providing comprehensive financial, audit, and tax advisory services.
-twitter_username: 
-github_username: sanyamsgarg-bot
-minimal_mistakes_skin: contrast
+description: >-
+  Chartered accountancy firm in Indore since 1979. Direct taxation,
+  assessment and tribunal work, audit, ITR and TDS filing, bookkeeping
+  and consultancy.
+url: "https://rawka-agrawal-company.github.io"
+logo: "/logo.png"
+locale: "en-IN"
+minimal_mistakes_skin: default
 search: true
 
-# Build settings
+# Build settings: permalink and post behaviour unchanged
 markdown: kramdown
 remote_theme: mmistakes/minimal-mistakes
 permalink: /:categories/:title/
-paginate: 5 
+paginate: 5
 paginate_path: /page:num/
 timezone: Asia/Kolkata
 
@@ -28,14 +32,14 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "Rawka Agrawal & Company"
-  avatar : "/logo.png"
-  bio    : "401, Chetak Centre, 12/2 RNT Marg, Indore 452001 <br> Phone: +91 98262 97313"
+  name: "Rawka Agrawal & Company"
+  avatar: "/logo.png"
+  bio: "401, Chetak Centre, 12/2 RNT Marg, Indore 452001"
   links:
-    - label: "Email Us"
+    - label: "Email"
       icon: "fas fa-fw fa-envelope"
       url: "mailto:sandeepgarg.fca@gmail.com"
-    - label: "Contact Form"
+    - label: "Contact"
       icon: "fas fa-fw fa-link"
       url: "/contact/"
 
@@ -51,7 +55,7 @@ defaults:
       type: posts
     values:
       layout: single
-      author_profile: true
+      author_profile: false
       read_time: true
       comments: false
       share: false
@@ -61,7 +65,7 @@ defaults:
       type: pages
     values:
       layout: single
-      author_profile: true
+      author_profile: false
 
 category_archive:
   type: liquid
