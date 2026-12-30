@@ -37,27 +37,22 @@ description: "Chartered accountancy firm in Indore since 1979. Direct taxation, 
 <div class="grid">
 {% assign shown = 0 %}
 {% for post in site.posts %}
-  {% if shown < 6 %}
-    {% assign title_down = post.title | downcase %}
-    {% unless title_down contains "goods and services tax" or title_down contains "goods & services tax" or title_down contains "gst" %}
-      {% assign parts = post.title | split: "|" %}
-      {% assign category = parts[0] | strip | replace: "Corporate Law", "Corporate law" | replace: "Income Tax", "Income tax" | replace: "Fema", "FEMA" %}
-      {% if parts.size > 1 %}
-        {% assign headline = post.title | remove_first: parts[0] | remove_first: "|" | strip %}
-      {% else %}
-        {% assign category = "Insight" %}
-        {% assign headline = post.title %}
-      {% endif %}
-      <a class="insight" href="{{ post.url | relative_url }}">
-        <div class="meta"><span>{{ category }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time></div>
-        <h3>{{ headline }}</h3>
-        <span class="read">Read insight</span>
-      </a>
-      {% assign shown = shown | plus: 1 %}
-    {% endunless %}
-  {% endif %}
+{% assign title_down = post.title | downcase %}
+{% unless title_down contains "goods and services tax" or title_down contains "goods & services tax" or title_down contains "gst" %}
+{% assign parts = post.title | split: "|" %}
+{% if parts.size > 1 %}
+{% assign category = parts[0] | strip | replace: "Corporate Law", "Corporate law" | replace: "Income Tax", "Income tax" | replace: "Fema", "FEMA" %}
+{% assign headline = post.title | remove_first: parts[0] | remove_first: "|" | strip %}
+{% else %}
+{% assign category = "Insight" %}
+{% assign headline = post.title %}
+{% endif %}
+<a class="insight" href="{{ post.url | relative_url }}"><div class="meta"><span>{{ category }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time></div><h3>{{ headline }}</h3><span class="read">Read insight</span></a>
+{% assign shown = shown | plus: 1 %}
+{% if shown == 6 %}{% break %}{% endif %}
+{% endunless %}
 {% endfor %}
-</div></div></section>
+</div><p><a class="btn navy" href="{{ '/posts/' | relative_url }}">View all updates</a></p></div></section>
 
 <section class="cta-band rac-full"><div class="wrap">
 <div><h2>Speak with the firm</h2><p>For direct tax, audit or accounting matters, reach our Indore office by phone or email.</p></div>
