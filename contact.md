@@ -28,9 +28,13 @@ description: "Contact Rawka Agrawal & Company, Chartered Accountants, 401 Chetak
   <input type="hidden" name="access_key" value="27d75b25-3c63-4e55-9e15-c4f9e577c265">
   <input type="hidden" name="subject" value="Website enquiry: Rawka Agrawal & Company">
   <label for="rac-name">Name</label>
-  <input id="rac-name" type="text" name="name" required>
+  <input id="rac-name" type="text" name="name" autocomplete="name" required>
   <label for="rac-email">Email</label>
-  <input id="rac-email" type="email" name="email" required>
+  <input id="rac-email" type="email" name="email" autocomplete="email" required>
+  <label for="rac-mobile">Mobile number</label>
+  <input id="rac-mobile" type="tel" name="mobile_number" autocomplete="tel" inputmode="tel" placeholder="+91" required>
+  <label for="rac-city">City</label>
+  <input id="rac-city" type="text" name="city" autocomplete="address-level2">
   <label for="rac-service">Service required</label>
   <select id="rac-service" name="service" required>
     <option>Direct tax / assessment</option>
