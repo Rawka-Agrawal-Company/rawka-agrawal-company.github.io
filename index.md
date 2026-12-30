@@ -2,7 +2,7 @@
 layout: splash
 author_profile: false
 title: "Rawka Agrawal & Company, chartered accountants in Indore"
-description: "End-to-end services in one place, from bookkeeping, resident and NRI return filing, income tax matters, assessment and tribunal work to audits, company law and company secretary related support."
+description: "End-to-end services in one place, from bookkeeping, resident and NRI return filing, income tax matters, assessment and tribunal work to audits, company law, company secretary related support and DSC (Digital Signature Certificate) preparation and support."
 ---
 
 <section class="hero rac-full" id="end-to-end-services"><span id="chartered-accountancy"></span><div class="wrap">
@@ -31,10 +31,11 @@ description: "End-to-end services in one place, from bookkeeping, resident and N
 <li class="journey-step"><span class="num">05</span><h3>Tribunal matters</h3><p>Appellate and tribunal work carried forward by the same firm that knows the books, the return and the assessment record.</p></li>
 <li class="journey-step"><span class="num">06</span><h3>Audits</h3><p>Statutory audit, bank branch audit, concurrent audit and internal audit, conducted to professional standards.</p></li>
 </ol>
-<div class="section-head" style="margin-top:48px"><p class="kicker">Also under the same roof</p><h2>Company law and secretarial support</h2><p>Company requirements are handled alongside tax and audit work, so records and compliance stay aligned.</p></div>
+<div class="section-head" style="margin-top:48px"><p class="kicker">Also under the same roof</p><h2>Company law, secretarial and DSC support</h2><p>Company requirements are handled alongside tax and audit work, so records and compliance stay aligned.</p></div>
 <div class="grid two">
 <article class="card"><h3>Company law work</h3><p>Company law related work and compliance support for companies, coordinated with their accounting, tax and audit requirements.</p></article>
 <article class="card"><h3>Company secretary related support</h3><p>Company secretary related working and support, provided as part of the firm’s one-place service for company clients.</p></article>
+<article class="card"><h3>DSC (Digital Signature Certificate)</h3><p>DSC preparation and support for filings and compliance, coordinated with the related company and tax work.</p></article>
 </div></div></section>
 
 <section class="block leadership-home alt rac-full" id="leadership"><div class="wrap">
