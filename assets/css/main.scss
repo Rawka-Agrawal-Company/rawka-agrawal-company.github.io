@@ -20,7 +20,7 @@ search: false
 .page__footer{background:#07162b;color:#aebdd0}
 .page__footer a{color:#dbe5f2}
 .layout--splash .page__content{max-width:none;padding:0}
-.layout--splash .page__content .rac-full{width:100vw;margin-left:calc(50% - 50vw)}
+.layout--splash .page__content .rac-full{width:100%;margin-left:0;margin-right:0}
 .page__content h1,.page__content h2,.page__content h3{font-family:Georgia,"Times New Roman",serif}
 .page__content a:not(.btn):not(.insight){color:#102c50}
 :root{--navy:#0a1e38;--navy2:#102c50;--gold:#c5a253;--gold2:#e7d3a1;--ink:#1c2733;--muted:#5b6b7c;--line:#e3e8ef;--bg:#f7f8fa;--white:#fff}
@@ -149,3 +149,16 @@ footer{background:#07162b;color:#aebdd0;padding:54px 0 34px}footer .cols{display
   #chartered-accountancy,#our-story,#services,#leadership,#office,#blog{scroll-margin-top:64px}
   .office-home{gap:1.4rem}
 }
+
+/* End-to-end service journey, footer case and overflow fixes */
+.page__footer,.page__footer *{text-transform:none !important;letter-spacing:normal !important}
+.page__footer a[href^="mailto:"]{text-transform:lowercase !important}
+.grid>*,.contact-grid>*,.home-leaders>*,.split>*,.journey>*{min-width:0}
+#end-to-end-services{scroll-margin-top:82px}
+.journey{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:journey}
+.journey-step{position:relative;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);padding:30px;border-radius:4px;box-shadow:0 10px 30px rgba(10,30,56,.05)}
+.journey-step h3{font-size:1.3rem;margin:10px 0 12px}
+.journey-step p{color:var(--muted);margin:0}
+.journey-step:not(:nth-child(3n)):after{content:"\2192";position:absolute;top:34px;right:-19px;z-index:2;width:16px;text-align:center;color:var(--gold);font-weight:800}
+@media(max-width:900px){.journey{grid-template-columns:1fr 1fr}.journey-step:after{display:none}#end-to-end-services{scroll-margin-top:64px}}
+@media(max-width:680px){.journey{grid-template-columns:1fr;gap:14px;padding-left:18px;border-left:2px solid var(--gold2)}.journey-step{padding:24px}}

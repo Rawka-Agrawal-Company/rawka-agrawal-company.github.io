@@ -3,21 +3,24 @@ layout: splash
 author_profile: false
 title: "Services"
 permalink: /services/
-description: "Assessment and tribunal work, statutory and bank audit, internal and concurrent audit, ITR and TDS filing, bookkeeping and consultancy in Indore."
+description: "End-to-end services from bookkeeping and return filing to income tax matters, assessment, tribunal work and audits."
 ---
 
 <section class="page-hero rac-full"><div class="wrap">
 <p class="eyebrow">Services</p>
-<h1>Tax, audit and accounting</h1>
-<p>Assessment and tribunal work, assurance services, and the bookkeeping and compliance discipline that supports them.</p>
+<h1>End-to-end services</h1>
+<p>One connected journey from bookkeeping and return filing to income tax communication, assessment, tribunal matters and audits.</p>
 </div></section>
 
-<section class="block"><div class="wrap"><div class="grid two">
-<article class="card"><span class="num">01</span><h3>Assessments and tribunal work</h3><p>Representation and support across the tax cycle.</p><ul><li>Income tax scrutiny and assessment proceedings</li><li>Appellate and tribunal related tax work</li><li>Replies, documentation and hearing support</li><li>Tax consultancy</li></ul></article>
-<article class="card"><span class="num">02</span><h3>Audit and assurance</h3><p>Independent assurance conducted to professional standards.</p><ul><li>Statutory audit</li><li>Bank branch audit</li><li>Concurrent audit</li><li>Internal audit</li></ul></article>
-<article class="card"><span class="num">03</span><h3>Return filing</h3><p>Accurate preparation and timely filing of statutory returns.</p><ul><li>Income tax return (ITR) filing</li><li>TDS return filing</li><li>Compliance calendars and documentation</li></ul></article>
-<article class="card"><span class="num">04</span><h3>Bookkeeping and consultancy</h3><p>Records and advice that keep financial decisions grounded.</p><ul><li>Bookkeeping and books of account</li><li>Financial and tax consultancy</li><li>Audit ready documentation systems</li></ul></article>
-</div></div></section>
+<section class="block"><div class="wrap">
+<ol class="journey">
+<li class="journey-step"><span class="num">01</span><h3>Bookkeeping</h3><p>Books of account maintained systematically through the year.</p></li>
+<li class="journey-step"><span class="num">02</span><h3>Return filing</h3><p>Income tax return and TDS return filing within statutory timelines.</p></li>
+<li class="journey-step"><span class="num">03</span><h3>Income tax matters and communication</h3><p>Notices, replies and department communication, with consultancy where a decision needs it.</p></li>
+<li class="journey-step"><span class="num">04</span><h3>Assessment and scrutiny</h3><p>Documentation, replies and representation support during assessment proceedings.</p></li>
+<li class="journey-step"><span class="num">05</span><h3>Tribunal matters</h3><p>Appellate and tribunal work with continuity from the assessment record.</p></li>
+<li class="journey-step"><span class="num">06</span><h3>Audits</h3><p>Statutory, bank branch, concurrent and internal audits to professional standards.</p></li>
+</ol></div></section>
 
 <section class="cta-band rac-full"><div class="wrap">
 <div><h2>Discuss a matter with the firm</h2><p>Reach our Indore office by phone or email.</p></div>
