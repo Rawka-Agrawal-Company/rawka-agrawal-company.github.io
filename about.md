@@ -3,22 +3,22 @@ layout: splash
 author_profile: false
 title: "About the firm"
 permalink: /about/
-description: "Rawka Agrawal & Company is a chartered accountancy firm in Indore established in 1979, focused on direct taxation, audit, bookkeeping and consultancy."
+description: "Rawka Agrawal & Company is a chartered accountancy firm in Indore offering assessment and tribunal work, audit, bookkeeping and consultancy."
 ---
 
 <section class="page-hero rac-full"><div class="wrap">
 <p class="eyebrow">About the firm</p>
-<h1>An Indore practice since 1979</h1>
-<p>Rawka Agrawal &amp; Company is a chartered accountancy firm based at Chetak Centre, RNT Marg, Indore, with direct taxation at the centre of its practice.</p>
+<h1>An Indore practice</h1>
+<p>Rawka Agrawal &amp; Company is based at Chetak Centre, RNT Marg, Indore.</p>
 </div></section>
 
 <section class="block"><div class="wrap split">
-<div><p class="kicker">Our practice</p><h2>Depth in direct taxation</h2>
+<div><p class="kicker">Our practice</p><h2>What the firm handles</h2>
 <p>The firm’s work spans income tax return filing, scrutiny and assessment proceedings, tribunal related matters, statutory and bank audits, internal and concurrent audit, bookkeeping, TDS return filing and consultancy.</p>
 <p>Engagements are led by partners and supported by a team of accountants, compliance executives and article assistants.</p></div>
 <div class="principles">
-<div><span>I</span><div><b>Established 1979</b><p>Over four decades of continuous practice in Indore.</p></div></div>
-<div><span>II</span><div><b>Assessment to tribunal</b><p>Direct tax work handled across its full lifecycle.</p></div></div>
+<div><span>I</span><div><b>Established in 1979</b><p>A long standing practice in Indore.</p></div></div>
+<div><span>II</span><div><b>Assessment to tribunal</b><p>Tax matters handled across the full lifecycle.</p></div></div>
 <div><span>III</span><div><b>Files based on evidence</b><p>Documentation maintained to answer scrutiny and audit from record.</p></div></div>
 </div></div></section>
 
