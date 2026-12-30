@@ -361,3 +361,16 @@ textarea{min-height:170px;resize:vertical}
 .page__content .office-card .office-details a{border-color:rgba(243,240,238,.38);background:rgba(243,240,238,.12);color:#f3f0ee}
 .page__content .office-card .office-details a:hover{background:rgba(243,240,238,.2);color:#fff}
 .page__content .office-card .office-details a:focus-visible{outline:3px solid #e8b36a;outline-offset:3px;background:rgba(243,240,238,.2);color:#fff}
+
+/* Stronger containment: grid tracks must shrink below control min-content */
+.page__content .contact-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.page__content .contact-home form,.page__content .contact-card,.page__content .contact-card form{min-width:0;max-width:100%}
+.page__content .form-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-width:0;max-width:100%}
+.page__content .form-grid>.field,.page__content .form-grid>.field.full{min-width:0;max-width:100%}
+.page__content .contact-home input,.page__content .contact-home select,.page__content .contact-home textarea,.page__content .contact-card input,.page__content .contact-card select,.page__content .contact-card textarea{display:block;box-sizing:border-box;width:100%;max-width:100%;min-width:0}
+@media(max-width:900px){.page__content .contact-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.page__content .form-grid{grid-template-columns:minmax(0,1fr)}}
+/* Office links: beat .page__content a:not(.btn):not(.insight) specificity */
+.page__content .office-card .office-details a:not(.btn),.page__content .office-card .office-details a:not(.btn):visited{border-color:rgba(243,240,238,.42);background:rgba(243,240,238,.14);color:#f3f0ee}
+.page__content .office-card .office-details a:not(.btn):hover{background:rgba(243,240,238,.24);color:#fff}
+.page__content .office-card .office-details a:not(.btn):focus-visible{outline:3px solid #e8b36a;outline-offset:3px;background:rgba(243,240,238,.24);color:#fff}
